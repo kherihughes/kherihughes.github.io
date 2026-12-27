@@ -1,13 +1,258 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kheri Hughes</title>
-<meta http-equiv="refresh" content="0; url=KheriHughes_Resume.pdf">
-<link rel="canonical" href="https://kherihughes.github.io/KheriHughes_Resume.pdf">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Kheri Hughes, software engineer. Selected work in machine learning systems, robotics, and connected vehicles.">
+  <link rel="canonical" href="https://kherihughes.github.io/">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <title>Kheri Hughes | Software Engineer</title>
+  <link rel="icon" href="assets/kh.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="dark.css">
+  <script defer src="dark.js"></script>
+  <script defer src="gallery.js"></script>
 </head>
 <body>
-<p><a href="KheriHughes_Resume.pdf">Kheri Hughes, resume (PDF)</a></p>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="letter" viewBox="0 0 24 24"><rect x="1.5" y="4.5" width="21" height="15" rx="1.3"/><path d="m2.3 5.6 9.7 7.2 9.7-7.2"/></symbol>
+    <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.63 22.41c.58.1.79-.25.79-.55v-2.15c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.95.1-.74.41-1.25.74-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.42.36.78 1.06.78 2.14v3.17c0 .3.21.66.8.55A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.3 1h17.4A2.3 2.3 0 0 1 23 3.3v17.4a2.3 2.3 0 0 1-2.3 2.3H3.3A2.3 2.3 0 0 1 1 20.7V3.3A2.3 2.3 0 0 1 3.3 1Zm1.1 8.5v10h3.1v-10zM4.1 6.2a1.85 1.85 0 1 0 3.7 0 1.85 1.85 0 0 0-3.7 0Zm5.6 3.3v10h3.1v-5.1c0-1.3.25-2.6 1.93-2.6 1.65 0 1.69 1.5 1.69 2.68v5.02h3.12v-5.67c0-2.8-.61-4.6-3.61-4.6a3.33 3.33 0 0 0-3.04 1.64h-.04V9.5Z"/></symbol>
+  </svg>
+  <div class="scene" aria-hidden="true"></div>
+  <main>
+    <section id="home">
+      <div class="intro">
+        <h1 tabindex="-1">Kheri Hughes</h1>
+        <p class="coast">Software engineer</p>
+        <nav aria-label="Portfolio">
+          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+          <a href="#education">Education</a>
+        </nav>
+        <div class="contact">
+          <a href="https://github.com/kherihughes" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#gh"/></svg></a>
+          <a href="https://www.linkedin.com/in/kherihughes/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+          <a href="mailto:kheri1577@gmail.com" aria-label="Email" title="Email"><svg aria-hidden="true"><use href="#letter"/></svg></a>
+          <a href="KheriHughes_Resume.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute; <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <div id="reader" hidden>
+      <nav aria-label="Portfolio">
+          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+          <a href="#education">Education</a>
+          <a class="close" href="#home" aria-label="Return home" title="Return home (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></a>
+      </nav>
+      <section id="work" hidden>
+        <h1 tabindex="-1">Work</h1>
+        <article>
+          <img src="assets/grounded.svg" alt="">
+          <div>
+            <h2>Grounded Superintelligence</h2>
+            <p>Software Engineer</p>
+            <time>2026</time>
+          </div>
+          <p>I built and ran Grounded&rsquo;s robotics data platform. My work ranged from the partner upload portal to distributed GPU pipelines that reconstructed 3D motion from six synchronized camera views.</p>
+          <p>I led data production for <a href="https://robocap10k.com/" target="_blank" rel="noopener">RoboCap-10k</a>, our open 10,000-hour dataset. I also built the backend that let developers process their own recordings through our API and Python SDK.</p>
+        </article>
+        <article>
+          <img src="assets/tesla.svg" alt="">
+          <div>
+            <h2>Tesla</h2>
+            <p>Data Engineer Intern</p>
+            <time>May &ndash; Oct 2025</time>
+          </div>
+          <p>I worked on the data infrastructure behind Tesla Energy&rsquo;s battery fleet. I built large-scale telemetry pipelines with PySpark and Airflow to monitor battery health and analyze performance at individual sites.</p>
+        </article>
+        <article>
+          <span class="crown"><img src="assets/columbia.svg" alt=""></span>
+          <div>
+            <h2>Columbia CRIS Lab</h2>
+            <p>ML Research Intern</p>
+            <time>Sep 2024 &ndash; May 2025</time>
+          </div>
+          <p>I investigated alternatives to backpropagation in energy-based neural networks, studying how internal representations emerge during training and how the underlying energy landscape supports both classification and generation.</p>
+        </article>
+        <article>
+          <img src="assets/ford.svg" alt="">
+          <div>
+            <h2>Ford Motor Company</h2>
+            <p>Software Engineer</p>
+            <time>Mar 2023 &ndash; Jun 2024</time>
+          </div>
+          <p>I built embedded C++ services for Ford&rsquo;s connected vehicle platform. My work focused on reliable, low-latency communication between vehicles and the cloud, from remote commands to telemetry and over-the-air updates.</p>
+        </article>
+      </section>
+    <section hidden id="projects">
+      <h1 tabindex="-1">Projects</h1>
+      <article id="driving">
+        <div>
+          <h2>What replay misses in autonomous driving</h2>
+          <p>Independent project &middot; CARLA</p>
+          <time>2026</time>
+        </div>
+        <p>I built a test harness in CARLA to see whether offline replay could predict how a self-driving car would brake. I ran a pretrained LEAD TransFuser model with and without a 100 ms delay in its combined LiDAR and radar grid.</p>
+        <p>In one scenario, the car started braking at the same time and spent the same total time on the brakes. But four of 32 braking decisions changed. Replay predicted just one of those changes.</p>
+        <details>
+          <summary>Compare braking decisions</summary>
+          <figure>
+            <div class="brakes" role="img" aria-label="Braking was on only with the current grid at 450 and 1,000 milliseconds, and only with the delayed grid at 800 and 850 milliseconds.">
+              <span>Current grid</span>
+              <svg viewBox="0 0 32 1" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 .5h7 M17 .5h2 M26 .5h6"/>
+                <path d="M8 .5h1 M19 .5h1"/>
+              </svg>
+              <span>100 ms delay</span>
+              <svg viewBox="0 0 32 1" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 .5h7 M17 .5h2 M26 .5h6"/>
+                <path d="M15 .5h2"/>
+              </svg>
+              <div><span>0 s</span><span>0.8 s</span><span>1.6 s</span></div>
+            </div>
+            <figcaption>Each colored block shows 50 ms of braking. <strong>Gold</strong> marks where only one version braked. The two runs for each setting agreed on all 32 decisions.</figcaption>
+          </figure>
+        </details>
+      </article>
+      <article id="inference">
+        <div>
+          <h2>Ahead-of-time LLM inference</h2>
+          <p>Columbia University &middot; IBM Research mentorship</p>
+          <time>2024</time>
+        </div>
+        <p>I tracked down the graph breaks that prevented PyTorch from exporting a model in IBM&rsquo;s Foundation Model Stack. Compiling it ahead of time with AOTInductor made cold starts 11.3&times; faster and warm inference 7.3&times; faster on a small LLaMA benchmark.</p>
+      </article>
+      <article id="agent-evaluation">
+        <div>
+          <h2>Where tool-using agents fail</h2>
+        </div>
+        <p>I built an evaluation framework that traces the sequence of tools an agent calls before a task fails. By comparing repeated runs, I could spot recurring mistakes and test whether the agent learned to recover from them.</p>
+      </article>
+      <article id="deep-derivatives">
+        <div>
+          <h2>Deep Derivatives</h2>
+          <p>Columbia University &middot; Reinforcement learning</p>
+          <time>2024</time>
+        </div>
+        <p>When should you exercise an American option rather than hold it? I built a deep Q-learning agent to study that decision, simulated price paths under constant and stochastic volatility, and implemented the Longstaff&ndash;Schwartz method as a baseline.</p>
+      </article>
+    </section>
+
+    <section hidden id="research">
+      <h1 tabindex="-1">Research</h1>
+      <article id="dataset">
+        <img src="assets/10k.jpg" alt="Examples of first-person video and 3D hand poses from RoboCap-10k">
+        <div>
+          <h2>RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning</h2>
+          <p class="authors"><strong>Kheri Hughes</strong>, et al. <span>First author &middot; arXiv 2026</span></p>
+          <p>I led data production for an open robot-learning dataset spanning 10,000 hours of video. Each episode pairs synchronized video with 3D motion and timed captions.</p>
+          <div class="links">
+            <a href="https://arxiv.org/abs/2611.26916" target="_blank" rel="noopener">Paper</a>
+            <a href="https://huggingface.co/datasets/groundedsi/RoboCap-10k" target="_blank" rel="noopener">Dataset</a>
+            <a href="https://robocap10k.com/" target="_blank" rel="noopener">Project</a>
+            <button data-gallery="dataset" aria-haspopup="dialog">View examples</button>
+          </div>
+        </div>
+      </article>
+      <article id="platform">
+        <img src="assets/cap.jpg" alt="The six-camera RoboCap assembly">
+        <div>
+          <h2>RoboCap: A New Platform for Egocentric Robot Learning</h2>
+          <p class="authors">Qasim Ali, Nikash Bhardwaj, <strong>Kheri Hughes</strong>, et al. <span>Co-author &middot; arXiv 2026</span></p>
+          <p>RoboCap records everyday tasks with six synchronized cameras mounted on a hat. I worked on the video pipeline that turns those views into 3D motion data.</p>
+          <div class="links">
+            <a href="https://arxiv.org/abs/2610.07217" target="_blank" rel="noopener">Paper</a>
+            <a href="https://www.gsi.company/blogs/the-robocap-for-robot-learning" target="_blank" rel="noopener">Project</a>
+            <button data-gallery="platform" aria-haspopup="dialog">View the hardware</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section hidden id="education">
+      <h1 tabindex="-1">Education</h1>
+      <article id="columbia" class="role">
+        <span class="crown"><img src="assets/columbia.svg" alt=""></span>
+        <div>
+          <h2>Columbia University</h2>
+          <p>New York, NY</p>
+          <time>2024 &ndash; 2026</time>
+        </div>
+        <div>
+          <h2>M.S. in Computer Science</h2>
+          <p>Machine Learning specialization</p>
+          <details>
+            <summary>Relevant coursework</summary>
+            <ul>
+              <li>High Performance Machine Learning</li>
+              <li>Scaling LLMs: Systems and Optimization</li>
+              <li>Deep Learning for Computer Vision</li>
+              <li>Deep Learning for Robot Manipulation</li>
+              <li>Advanced Topics in Deep Learning</li>
+              <li>Natural Language Processing</li>
+              <li>Reinforcement Learning</li>
+              <li>Causal Inference</li>
+              <li>Introduction to Cryptography</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+      <article id="carleton" class="role">
+        <img src="assets/carleton.svg" alt="">
+        <div>
+          <h2>Carleton University</h2>
+          <p>Ottawa, Canada</p>
+          <time>2019 &ndash; 2022</time>
+        </div>
+        <div>
+          <h2>Bachelor of Computer Science (Honours)</h2>
+          <p>High Distinction &middot; Dean&rsquo;s Honour List</p>
+          <details>
+            <summary>Relevant coursework</summary>
+            <ul>
+              <li>Operating Systems</li>
+              <li>Introduction to Systems Programming</li>
+              <li>Design and Analysis of Algorithms</li>
+              <li>Abstract Data Types and Algorithms</li>
+              <li>Database Management Systems</li>
+              <li>Programming Paradigms</li>
+              <li>Introduction to Software Engineering</li>
+              <li>Object-Oriented Software Engineering</li>
+              <li>Fundamentals of Web Applications</li>
+              <li>Human-Computer Interaction</li>
+              <li>Introduction to Computer Science I &amp; II</li>
+              <li>Introduction to Machine Learning</li>
+              <li>Introduction to Artificial Intelligence</li>
+              <li>Introduction to Robotics</li>
+              <li>Linear Algebra</li>
+              <li>Elementary Calculus II</li>
+              <li>Introduction to Statistical Modelling I</li>
+              <li>Discrete Structures I &amp; II</li>
+              <li>Introduction to Symbolic Logic</li>
+              <li>Computing, Society and Ethics</li>
+              <li>Honours Thesis: Ultrasound Image Classification</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+    </section>
+    </div>
+  </main>
+  <dialog aria-labelledby="gallery-title">
+    <div class="gallery-heading">
+      <h2 id="gallery-title"></h2>
+      <button type="button" aria-label="Close gallery" class="dismiss">&times;</button>
+    </div>
+    <div class="stage"></div>
+    <div class="controls">
+      <button type="button" aria-label="Previous image">&#8592;</button>
+      <p aria-live="polite" aria-atomic="true"></p>
+      <button type="button" aria-label="Next image">&#8594;</button>
+    </div>
+  </dialog>
 </body>
 </html>
