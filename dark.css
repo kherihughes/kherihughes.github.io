@@ -75,8 +75,16 @@ h1 {
   font: 400 clamp(3.65rem, min(7.2vw, 12svh), 7.8rem)/1 var(--serif);
   letter-spacing: -.025em;
 }
-.intro p { margin: .54em 0 .85em; text-wrap: balance; }
-.coast { letter-spacing: .065em; font-size: .96em; }
+.intro .coast {
+  max-width: min(31em, 91vw);
+  margin: .8em auto 1.15em;
+  font-size: clamp(.95rem, 4.75vw, clamp(1rem, 1.45vw, 1.25rem));
+  font-weight: 400;
+  text-wrap: balance;
+}
+#home {
+  background: radial-gradient(ellipse 55% 50% at 50% 58%, #060e225e, transparent);
+}
 nav, .contact { display: flex; align-items: center; }
 .intro nav {
   color: var(--accent);
@@ -290,7 +298,6 @@ dialog button { font-size: 1.6rem; min-width: 44px; height: 44px; }
 @media (max-width: 940px) {
   #reader { width: 96%; padding-inline: 2.5vw; }
   .intro nav { gap: 2.6vw; }
-  .intro p { text-wrap: pretty; }
 }
 @media (max-width: 760px), (max-aspect-ratio: 4/5) {
   .scene { background-position: 72% center; }
@@ -298,7 +305,6 @@ dialog button { font-size: 1.6rem; min-width: 44px; height: 44px; }
   h1 { font-size: clamp(2.8rem, 12.9vw, 5rem); }
   .intro { font-size: clamp(1rem, 4.3vw, 1.18rem); }
   .intro nav { gap: clamp(12px, 4vw, 30px); font-size: clamp(.88rem, 3.9vw, 1.09rem); }
-  .coast { letter-spacing: .025em; }
   .contact { margin-top: .85em; padding-top: 1em; }
   .contact a { min-width: 32px; justify-content: center; }
   .contact svg { width: 21px; height: 21px; }
