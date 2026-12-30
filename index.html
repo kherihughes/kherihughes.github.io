@@ -190,34 +190,6 @@
 
     <section hidden id="projects">
       <h1 tabindex="-1">Projects</h1>
-      <article id="driving">
-        <div>
-          <h2>What replay misses in autonomous driving</h2>
-          <p>Independent project &middot; CARLA</p>
-          <time>2026</time>
-        </div>
-        <p>I built a test harness in CARLA to see whether offline replay could predict how a self-driving car would brake. I ran a pretrained LEAD TransFuser model with and without a 100 ms delay in its combined LiDAR and radar grid.</p>
-        <p>In one scenario, the car started braking at the same time and spent the same total time on the brakes. But four of 32 braking decisions changed. Replay predicted just one of those changes.</p>
-        <details>
-          <summary>Compare braking decisions</summary>
-          <figure>
-            <div class="brakes" role="img" aria-label="Braking was on only with the current grid at 450 and 1,000 milliseconds, and only with the delayed grid at 800 and 850 milliseconds.">
-              <span>Current grid</span>
-              <svg viewBox="0 0 32 1" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 .5h7 M17 .5h2 M26 .5h6"/>
-                <path d="M8 .5h1 M19 .5h1"/>
-              </svg>
-              <span>100 ms delay</span>
-              <svg viewBox="0 0 32 1" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 .5h7 M17 .5h2 M26 .5h6"/>
-                <path d="M15 .5h2"/>
-              </svg>
-              <div><span>0 s</span><span>0.8 s</span><span>1.6 s</span></div>
-            </div>
-            <figcaption>Each colored block shows 50 ms of braking. <strong>Gold</strong> marks where only one version braked. The two runs for each setting agreed on all 32 decisions.</figcaption>
-          </figure>
-        </details>
-      </article>
       <article id="inference">
         <div>
           <h2>Ahead-of-time LLM inference</h2>
